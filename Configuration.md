@@ -11,19 +11,15 @@ Name | Description | Default
 open | Tag opening delimiter | `{{`
 close | Tag closing delimiter | `}}`
 
-You can also construct an instance of `Elements` with a configuration object besides your template.
+You can also construct an instance of `Elements` with a configuration object:
 
 ```javascript
-const instance = new Elements(`
-	Hello ((name))
-`, {
+const instance = new Elements({
 	open: '((',
 	close: '))',
 });
 
-instance.render({name: 'Alice'});
+instance.render('Hello ((name))', {name: 'Alice'});
 ```
 
 > Hello Alice
-
-**Note:** The instance can be used to parse a single template multiple times with different data.
