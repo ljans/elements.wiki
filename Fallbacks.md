@@ -23,4 +23,4 @@ They are _equivalent_ because `array.length` is considered empty exactly when `a
 {{#array.length}} ... {{/array.length}}
 ```
 
-They are completely different, because the second one is renderend using a [**scalar**](scalars), not an [**array**](arrays).
+They are completely different, because the second one is rendered using a [**scalar**](scalars), not an [**array**](arrays).
