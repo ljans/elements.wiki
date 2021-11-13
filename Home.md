@@ -5,7 +5,7 @@ It turns something ugly like this:
 ```javascript
 let html = '<ul class="products">';
 for(let product of data.products) {
-    html+= '<li><div class="title">'+product.title+'</div><ul class="properties">';
+	html+= '<li><div class="title">'+product.title+'</div><ul class="properties">';
 	for(let property of product.properties) html+= '<div>'+property.name+': '+property.value+'</div>';
 	html+= '</ul></li>';
 }
