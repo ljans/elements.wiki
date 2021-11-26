@@ -1,6 +1,6 @@
 ### Table of contents
 
-1. Introduction
+1. [Introduction](../wiki)
 	1. [Tags](tags)
 	2. [Sections](sections)
 2. [Rendering](rendering)
